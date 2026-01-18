@@ -1,11 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio João Pedro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <h1>Portifolio</h1>
+
+    <div class="particles"></div>
+    <nav class="navegator">
+        <ul>
+            <li><a href="#start" class="navegator-link">Inicio</a></li>
+        </ul>
+        <ul>
+            <li><a href="#session-perfil" class="navegator-link">Sobre mim</a></li>
+        </ul>
+        <ul>
+            <li><a href="#projects" class="navegator-link">Projetos</a></li>
+        </ul>
+        <ul>
+            <li><a href="#contact" class="navegator-link">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main id="start" class="starter">
+        <img class="photo-perfil" src="img\eu.jpg" alt="Foto do desenvolvedor">
+        <h1>João Pedro Braga</h1>
+        <p class="subtitle">Desenvolvedor back-end</p>
+    </main>
+
+    <section id="session-perfil" class="session-perfil">
+        <h2 class="about-me">Sobre mim</h2>
+        <div class="about-paragraph">
+            <p class="biography">
+                Desenvolvedor web especializado na criação de sites utilizando frameworks que garantem segurança,
+                desempenho e qualidade.
+                <br><br>
+                Desenvolvimento de pequenas aplicações, APIs e automações em Python para empresas e clientes.
+                <br><br>
+                Criação de sistemas e dashboards interativos utilizando Power BI.
+            </p>
+
+        </div>
+    </section>
+
+    <section id="projects" class="session-projects">
+        <h2 class="about-projects">Meus projetos</h2>
+        <div class="projects-box">
+
+            <div class="projects-cards">
+                <img class="project-images" src="img\project1.jpeg" alt="Imagem do Projeto 1">
+                <div class="box-text">
+                    <h3 class="name-project">Criação de sites</h3>
+                    <p class="description-project">Criação de sites exclusivos e funcionais, com design moderno e
+                        intuitivo, focado em atender às necessidades do seu negócio. Desenvolvo soluções eficazes que
+                        garantem uma excelente experiência para o usuário, ajudando a alcançar os objetivos do seu
+                        projeto com plataformas atrativas e de fácil navegação. Ideal para quem busca uma presença
+                        online impactante.</p>
+                </div>
+            </div>
+
+            <div class="projects-cards">
+                <img class="project-images" src="img\project2.png" alt="Imagem do Projeto 2">
+                <div class="box-text">
+                    <h3 class="name-project">APIs com AppsScript</h3>
+                    <p class="description-project">Utilizo o Google Apps Script para automatizar e integrar diversos
+                        serviços do Google, como Google Sheets, Gmail, Google Drive, YouTube, e mais. Isso permite criar
+                        soluções personalizadas, otimizar fluxos de trabalho e conectar aplicativos para melhorar a
+                        produtividade</p>
+                </div>
+            </div>
+
+            <div class="projects-cards">
+                <img class="project-images" src="img\project3.png" alt="Imagem do Projeto 2">
+                <div class="box-text">
+                    <h3 class="name-project">Dashboards Interativos em Power BI</h3>
+                    <p class="description-project">
+                        Os dashboards em Power BI oferecem uma maneira eficiente e visual de monitorar e analisar dados
+                        importantes para o seu negócio. Com gráficos dinâmicos, tabelas e indicadores de
+                        desempenho, você pode acompanhar métricas em tempo real, identificar tendências e tomar
+                        decisões mais informadas. Ideais para empresas que buscam uma visão clara e estratégica de
+                        suas operações, otimizando a análise de resultados.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="session-contact">
+        <h2 class="about-contact">Entre em contato</h2>
+        <form class="form-contact" id="form" onsubmit="sendwhatsapp(event)">
+            <div class="group-form">
+                <input type="text" class="text-sent" id="text-name" name="name-client" placeholder="Nome">
+            </div>
+            <div class="group-form">
+                <textarea class="text-sent" rows="10" name="text-client" id="text-area"
+                    placeholder="Digite sua mensagem"></textarea>
+            </div>
+
+            <button class="button-form" type="submit">Enviar para whatsaap</button>
+        </form>
+    </section>
+
+
+    <script>
+        function sendwhatsapp(event) {
+            event.preventDefault();
+            const name = document.getElementById("text-name").value;
+            const textuser = document.getElementById("text-area").value;
+            const text = "Olá, me chamo " + name + ", " + textuser;
+
+            const msgformated = encodeURIComponent(text);
+            const send = 'https://wa.me//5532998284151?text=' + msgformated;
+            window.open(send, '_blank');
+            console.log(send);
+        }
+
+    </script>
 </body>
+
+
 </html>
