@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *{
     margin: 0%;
     padding: 0%;
@@ -416,3 +417,423 @@ h1{
         padding: 1.5rem;
     }
 }
+=======
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Libre Baskerville", serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+.particles{
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.5;
+    background: 
+        radial-gradient(circle at 10% 20%, var(--first) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, var(--first) 0%, transparent 20%),
+        var(--allblack);
+    
+}
+
+@keyframes float {
+    0% ,100% {
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-20%);
+
+    }
+}
+
+:root{
+    --first: #4f46e5;
+    --second: #7c3aed;
+    --black : #0f172a;
+    --allblack: #0a0f1c;
+    --ligh: #e2e8f0;
+    --glassed: rgba(255,255,255,0.1);
+    --transparent:rgba(15,29,42,0.8);
+    --boxshadow: rgba(79,70,229,0.3);
+}
+
+body{
+    background-color: var(--black);
+    color: var(--ligh);
+}
+
+li{
+    list-style: none;
+    /*width: 10vw;*/
+
+}
+.navegator {
+    position: fixed;
+    background-color: var(--transparent);
+    width: 100vw;
+    height: 10vh !important;
+    z-index: 100;
+    padding: 1.7vw;
+    display: flex;
+    list-style: none;
+    gap: 2vw;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+
+
+.navegator-link {
+    margin: 0 auto;
+    width: 100;
+    text-decoration: none;
+    color: var(--ligh);
+    padding: 1vw;
+    font-size: 1vw;
+}   
+.navegator-link::after{
+    content: "";
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, var(--first), var(--second)) ;
+    transition: width 0.6s ease;
+}
+
+.navegator-link:hover::after{
+    width: 100%;
+
+}
+
+.starter{
+
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.photo-perfil{
+    width: 20vw;
+    border-radius: 50%;
+    box-shadow: 0 0 2vw var(--boxshadow);
+    border:3.5px var(--glassed);
+    animation: float 7s ease-in-out infinite;
+}
+h1{
+    font-size: 2.5vw;
+    color: var(--first);
+    font-weight: bold;
+    margin: 1.5vh;
+
+}
+.subtitle{
+    font-size: 1.5vw;
+    color: var(--ligh);
+
+}
+
+.session-perfil{
+    padding: 6vw 2vh;
+}
+.about-me{
+    font-size: 2.0vw;
+    color: var(--ligh);
+    text-align: center;
+
+}
+.about-paragraph{
+    padding: 2.0vw;
+    margin: 0 auto;
+    max-width: 40vw;
+    border-radius: 10%;
+    border-color: var(--glassed);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.05);
+}
+.biography{
+    text-align: center;
+    font-size: 1.8vw;
+    margin-bottom: 1vw;
+
+}
+
+.session-projects{
+    padding: 6vw 2vh;
+}
+.box-text{
+
+    padding: 2vw;
+}
+
+.about-projects{
+    text-align: center;
+    font-size: 2.5vw;
+    margin-bottom: 3.5vh;
+  
+}
+
+.projects-box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 100vw;
+
+
+}
+.projects-cards {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10%;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--glassed);
+    overflow: hidden;
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+
+
+.projects-cards:hover{
+    box-shadow: 0px 10px 20px rgba(79,70,229,0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+.project-images{
+    height: 25vh;
+    width: 100%;
+    object-fit: fill;
+}
+
+.name-project{
+    text-align: center;
+    font-size: 2vw;
+    margin-bottom: 4vh;
+    color: rgba(226, 232, 240, 0.8);
+}
+
+.description-project{
+    font-size: 1.2vw;
+    text-align: center;
+    margin-bottom: 2vh;
+
+
+}
+
+.session-contact{
+    padding: 6vw 2vh;
+}
+
+.about-contact{
+ 
+    text-align: center;
+    font-size: 2.5vw;
+    margin-bottom: 3.5vh;
+}
+
+.form-contact{
+    max-width: 45vw;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 5vw;
+    backdrop-filter: blur(5px);
+    padding: 2.5vw;
+    border: 1px solid var(--glassed);
+    margin-bottom: 3.5vh;
+
+}
+
+.group-form{
+
+    margin-bottom: 2.5vw;
+} 
+
+.text-sent{
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 3vw;
+    border: 1px solid var(--glassed);
+    color: var(--ligh);
+    outline: none;
+}
+.text-sent:focus{
+    border-color: var(--second);
+    box-shadow: 0px 10px 20px rgba(79,70,229,0.2);
+}
+.button-form{
+
+    color: var(--ligh);
+    background: linear-gradient(45deg , var(--first),var(--second) );
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5vw;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: all 0.6s ease;
+}
+.button-form:hover{
+
+    transform: translateY(-4px);
+    box-shadow: 0px 5px 15px rgba(79,70,229,0.4);
+
+}
+/**********************************************************************************************/
+
+/* Ajustes para telas pequenas (dispositivos móveis) */
+@media (max-width: 768px) {
+    .navegator {
+        flex-direction: column;
+        height: auto;
+        padding: 5vw 3vw;
+        gap: 2.5vw;
+    }
+
+    .navegator-link {
+        font-size: 4vw;  
+        padding: 2vw;
+    }
+
+    /* Starter */
+    .starter {
+        min-height: 60vh;
+    }
+
+    .photo-perfil {
+        width: 40vw;
+    }
+
+    h1 {
+        font-size: 5vw;
+    }
+
+    .subtitle {
+        font-size: 4vw;
+    }
+
+    .session-perfil {
+        padding: 6vw 5vh;
+    }
+
+    .about-me {
+        font-size: 5vw;
+    }
+
+    .biography {
+        font-size: 4vw;
+    }
+
+    .session-projects {
+        padding: 6vw 5vh;
+    }
+
+    .projects-box {
+        grid-template-columns: 1fr;
+        gap: 4vw;
+    }
+
+    .project-images {
+        height: 30vh;
+    }
+
+    .name-project {
+        font-size: 4vw;
+    }
+
+    .description-project {
+        font-size: 3.5vw;
+    }
+
+    .form-contact {
+        max-width: 80vw;
+        padding: 5vw;
+    }
+
+    .group-form {
+        margin-bottom: 6vw;
+    }
+
+    .text-sent {
+        padding: 2vw;
+    }
+
+    .button-form {
+        padding: 2vw;
+        font-size: 4vw;
+    }
+}
+
+/* Ajustes para telas médias (tablets) */
+@media (max-width: 1024px) {
+    .navegator {
+        flex-direction: column;
+        padding: 3vw;
+    }
+
+    .navegator-link {
+        font-size: 2.5vw;
+        padding: 1.5vw;
+    }
+
+    .photo-perfil {
+        width: 30vw;
+    }
+
+    h1 {
+        font-size: 3.5vw;
+    }
+
+    .subtitle {
+        font-size: 2.5vw;
+    }
+
+    .session-perfil {
+        padding: 6vw 4vh;
+    }
+
+    .about-me {
+        font-size: 2.5vw;
+    }
+
+    .biography {
+        font-size: 2.2vw;
+    }
+
+    .projects-box {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .project-images {
+        height: 30vh;
+    }
+
+    .name-project {
+        font-size: 3.5vw;
+    }
+
+    .description-project {
+        font-size: 3vw;
+    }
+
+    .form-contact {
+        max-width: 70vw;
+        padding: 4vw;
+    }
+
+    .text-sent {
+        padding: 1.5rem;
+    }
+
+    .button-form {
+        padding: 1.5rem;
+    }
+}
+>>>>>>> f8eff525692ca964b0389b4468739a999b4b1f00
